@@ -58,7 +58,7 @@ footer p{font-size:15px;color:var(--sec);margin-bottom:8px}
 <a href="/every-tank/terms/">Terms of use</a>
 </nav>
 <h1>Privacy policy</h1>
-<p class="meta">Every Tank, by The Cosy People. Last updated 17 November 2026.</p>
+<p class="meta">Every Tank, by The Cosy People. Last updated 2 December 2026.</p>
 
 <p class="lede">Your log is yours. It lives on your iPhone or iPad and in your own iCloud. There's no account, I don't run a server that holds it, and I can't read what you put in it.</p>
 
@@ -67,8 +67,10 @@ footer p{font-size:15px;color:var(--sec);margin-bottom:8px}
 
 <h2>What I collect</h2>
 <p>I don't receive your vehicles, fill-ups, services, costs, receipts or anything else you put into the app.</p>
-<p>The one thing that leaves your device is the record of your Pro purchase, which goes to RevenueCat, the service I use to check who owns Pro and to see my sales. That record sits under a random ID the app makes up, not your name, email or Apple Account, so it isn't linked to you. The App Store privacy label for Every Tank shows this as Purchase History, not linked to you and not used for tracking. More on it under Buying Pro.</p>
-<p>Every Tank has no analytics, crash reporter or advertising. Apart from RevenueCat's code for purchases, it uses Apple's own frameworks and nothing else. It never asks to track you, and it doesn't read the advertising identifier.</p>
+<p>Two things leave your device. The first is the record of your Pro purchase, which goes to RevenueCat, the service I use to check who owns Pro and to see my sales. That record sits under a random ID the app makes up, not your name, email or Apple Account, so it isn't linked to you. More on it under Buying Pro.</p>
+<p>The second is a crash report, sent only if the app crashes, so I can find and fix the fault. More on it under Crash reports.</p>
+<p>The App Store privacy label for Every Tank shows these as Purchase History, Crash Data and Device ID (the random ID for this install that comes with a crash report), all not linked to you and not used for tracking.</p>
+<p>Every Tank has no analytics and no advertising. Apart from RevenueCat for purchases and Firebase Crashlytics for crash reports, it uses Apple's own frameworks and nothing else. It never asks to track you, and it doesn't read the advertising identifier.</p>
 
 <h2>Where your log lives</h2>
 <p>Your log is stored on your device, in the app's own storage. If you're signed in to iCloud, Every Tank also keeps a copy in the private iCloud database that Apple sets aside for the app under your Apple Account. That is how your log reaches your other devices and comes back when you get a new phone.</p>
@@ -91,6 +93,10 @@ footer p{font-size:15px;color:var(--sec);margin-bottom:8px}
 <p>To check whether you own Pro, the app uses <a href="https://www.revenuecat.com/privacy/">RevenueCat</a>. When the app opens, and when you buy or restore Pro, it sends RevenueCat a random ID that the app made up on your device, Apple's record of your in-app purchases, the app version, the iOS version and the device model. Like any server, RevenueCat also sees your device's internet address when the app connects. RevenueCat checks the purchase with Apple and tells the app whether Pro is on. It sends nothing from your log, because the app never gives it any.</p>
 <p>RevenueCat shows me purchases under those random IDs, with the country and price, so I can see how Every Tank is selling. Nothing there tells me who you are, and there is no account to match it to. RevenueCat handles the data for me under its own <a href="https://www.revenuecat.com/privacy/">privacy policy</a>, and it doesn't use it to track you or sell it. If you want your purchase record removed, email me from Settings and I'll ask RevenueCat to delete it. Pro stays yours either way, because Apple keeps the purchase.</p>
 
+<h2>Crash reports</h2>
+<p>When Every Tank crashes, it sends a crash report to <a href="https://firebase.google.com/support/privacy">Firebase Crashlytics</a>, a Google service, the next time it opens. A report holds the app version, the device model, the iOS version, the code that was running when it crashed and a random ID for this install. It never holds your log, your vehicles, your receipts or anything you typed, and it isn't linked to you.</p>
+<p>I use the reports only to find and fix crashes. Google keeps them for me under its own terms and deletes them after 90 days.</p>
+
 <h2>Emailing me</h2>
 <p>When you choose Email support in Settings, the app opens a draft in your mail app, addressed to me. Under your message it adds a short block so I can help faster: the app version, whether you're on an iPhone or an iPad, the iOS version, the device model (a code such as iPhone17,1), your region, how many vehicles and fill-ups you have, your units, whether Pro is on, and the random purchase ID described under Buying Pro. It never includes names, plates, odometer readings or money. You can read it and delete it before you send, and nothing goes anywhere until you press send.</p>
 <p>When you email me, I receive your address and whatever you write. I use it to reply, and I don't add you to a mailing list. If you'd like me to delete a conversation, say so and I will.</p>
@@ -102,7 +108,7 @@ footer p{font-size:15px;color:var(--sec);margin-bottom:8px}
 <p>This page doesn't use cookies or analytics. It's hosted on GitHub Pages, which, like any web host, sees the address of the device asking and the page it asked for, so it can deliver the page and keep the site safe. GitHub covers that under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>.</p>
 
 <h2>Children</h2>
-<p>Every Tank is made for drivers and isn't directed at children. Apart from the purchase record described above, which carries no name or contact details, it collects nothing, so there is nothing about a child for me to hold.</p>
+<p>Every Tank is made for drivers and isn't directed at children. Apart from the purchase record and crash reports described above, neither of which carries a name or contact details, it collects nothing, so there is nothing about a child for me to hold.</p>
 
 <h2>Your choices</h2>
 <ul>
